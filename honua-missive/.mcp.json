@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "missive": {
+      "command": "python3",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/missive_server.py"],
+      "env": {
+        "MISSIVE_API_KEY": "${MISSIVE_API_KEY}"
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "honua-missive",
+  "version": "0.1.0",
+  "description": "Connects Claude to Missive — read conversations, draft emails, search the inbox, and manage contacts.",
+  "author": {
+    "name": "Honua Music Group"
+  }
+}
